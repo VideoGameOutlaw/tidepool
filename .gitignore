@@ -1,0 +1,10 @@
+/target
+/node_modules
+/dist
+/test-results
+*.swp
+*.swo
+.DS_Store
+/tidepool.tpool
+/tidepool-day*.svg
+/tidepool-day*.ansi

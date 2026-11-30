@@ -1,0 +1,15 @@
+[workspace]
+members = ["tidepool-core", "tidepool-render", "tidepool"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+[profile.dev]
+opt-level = 1

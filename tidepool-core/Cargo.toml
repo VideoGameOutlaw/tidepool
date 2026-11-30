@@ -1,0 +1,11 @@
+[package]
+name = "tidepool-core"
+description = "Deterministic tide-pool ecosystem simulation with evolving neural creatures"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+readme = "../README.md"
+keywords = ["simulation", "ecology", "evolution", "deterministic"]
+categories = ["simulation"]
+
+[dependencies]

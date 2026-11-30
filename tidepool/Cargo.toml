@@ -1,0 +1,18 @@
+[package]
+name = "tidepool"
+description = "A living ecosystem in your terminal"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+readme = "../README.md"
+keywords = ["simulation", "ecology", "terminal", "evolution"]
+categories = ["simulation", "command-line-utilities"]
+
+[[bin]]
+name = "tidepool"
+path = "src/main.rs"
+
+[dependencies]
+tidepool-core = { path = "../tidepool-core" }
+tidepool-render = { path = "../tidepool-render" }
+crossterm = "0.28"

@@ -1,0 +1,11 @@
+[package]
+name = "tidepool-render"
+description = "Terminal and SVG rendering for the Tidepool ecosystem"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+readme = "../README.md"
+keywords = ["terminal", "tui", "braille", "truecolor"]
+
+[dependencies]
+tidepool-core = { path = "../tidepool-core" }
