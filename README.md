@@ -112,7 +112,7 @@ Eight seeds, 300 days each, default settings. Population columns are the mean da
 - Predator counts swing widely, about four to fourteen fold between their lowest and highest day in the runs where they never died out, except seed 2 at under three fold. The lag statistic is weak: r ranges from -0.13 to 0.70 and four lags sit at the search limit. Read it as large fluctuations that predators take part in, not as clean Lotka-Volterra cycles.
 - The largest relative error was 2e-15 for matter and 1e-12 for energy.
 
-Reproduce it with `cargo run --release -p tidepool-core --example survey -- 300`. The pictures show seed 4 at day 200.
+Reproduce it with `cargo run --release -p tidepool-core --example survey -- 300`. The `oscillation` line that `--headless` prints is computed over every day, including the first 30 that this table leaves out as the founders settle in, so its lag and r differ from the table for the same seed (seed 11: 30 days and 0.78 there, 35 and 0.70 here). The pictures show seed 4 at day 200.
 
 ## Test
 
